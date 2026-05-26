@@ -7,9 +7,9 @@ Use the project as a repo template in GitHub [here](https://github.com/YodasWs/w
 
 Then run the following command line instructions:
 ```bash
-yarn set verion 4.x && yarn
-
 vim package.json # to edit your project URLs, name, etc.
+
+yarn set verion 4.x && yarn
 
 gulp init -n <site title>
 
