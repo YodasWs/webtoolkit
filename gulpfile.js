@@ -447,7 +447,8 @@ function lintTests() {
 		'!**/min.js',
 	])
 		.pipe(plugins.lintES(options.lintES || {}))
-		.pipe(plugins.lintES.format());
+		.pipe(plugins.lintES.format())
+		.pipe(plugins.lintES.failAfterError());
 };
 
 function lintJs() {
@@ -459,7 +460,8 @@ function lintJs() {
 		'!**/min.js',
 	])
 		.pipe(plugins.lintES(options.lintES || {}))
-		.pipe(plugins.lintES.format());
+		.pipe(plugins.lintES.format())
+		.pipe(plugins.lintES.failAfterError());
 };
 
 export { lintJs as 'lint:js' };
